@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+<link rel="stylesheet" href="gitstyle.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" /> -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" /> -->
+  <link rel="stylesheet" href="css/styles.css" /> -->
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Your Name</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+        aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="py-5 bg-light">
+    <div class="container d-lg-flex align-items-center gap-4">
+      <div class="text-center text-lg-start">
+        <h1 class="display-5 fw-bold">Hi, I'm <span class="text-primary">Anish Sarkar</span></h1>
+        <p class="lead">Contribute to innovative problem-solving, and advance practical understanding of quantum algorithms and photonic hardware through focused experimentation and technical collaboration..</p>
+        <p>
+          <a href="#projects" class="btn btn-primary me-2">See Projects</a>
+          <a href="assets/resume.pdf" class="btn btn-outline-secondary" target="_blank">Resume</a>
+        </p>
+      </div>
+      <div class="mx-auto mt-4 mt-lg-0" style="max-width:260px;">
+        <img src="Chapter-1/images/Bearded-Man-Avatar-Icon-Graphics-59392089-1.jpg" alt="avatar" class="img-fluid rounded-circle shadow" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="h3 mb-3">About</h2>
+      <p>Driven to contribute to innovative problem-solving and advance practical understanding of quantum algorithms and photonic hardware through focused experimentation, technical collaboration, and a commitment to cutting-edge research in quantum technologies.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-5 bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="h3">Projects</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="Chapter-1/images/ChatGPT Image ১১ ডিসে, ২০২৫, ১১_১৭_২২ AM.png" class="card-img-top" alt="project1">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Portfolio performance analysis</h5>
+              <p class="card-text">Short summary:   • Applied Python (Pandas, Numpy, Matplotlib) to analyze investments. 
+      • Generated reports with Sharpe Ratio, Volatility, and Beta vs Benchmarks.</p>
+              <div class="mt-auto">
+                <a href="https://github.com/yourusername/project1" target="_blank" class="btn btn-sm btn-outline-primary me-2">
+                  <i class="bi bi-github"></i> Code
+                </a>
+                <a href="#" class="btn btn-sm btn-primary" target="_blank">Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- duplicate project cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <h2 class="h3 mb-3">Skills</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><div class="p-3 border rounded text-center">HTML</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 border rounded text-center">CSS / Bootstrap</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 border rounded text-center">JavaScript</div></div>
+        <div class="col-6 col-md-3"><div class="p-3 border rounded text-center">Python / Data</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h3 mb-3">Contact</h2>
+      <div class="row">
+        <div class="col-lg-6">
+          <form action="https://formspree.io/f/your-form-id" method="POST" target="_blank">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input name="name" type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input name="_replyto" type="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea name="message" rows="4" class="form-control" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <p>Or email me at <a href="mailto:you@example.com">anish.sarkar@msds.christuniversity.in</a></p>
+          <p>Links: <a href="https://github.com/Proton-08" target="_blank">GitHub</a> • <a href="https://www.linkedin.com/in/anish-sarkar-87631416b/" target="_blank">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4">
+    <div class="container text-center small text-muted">
+      © <span id="year"></span> Your Name — Built with Bootstrap
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
